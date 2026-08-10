@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-07-19T06:03:31Z",
+  "backtrans_model": "gpt-5.2-2025-12-11",
+  "judge_model": "gpt-5.4-2026-03-05",
+  "prompt_version": "stl_bt_v2",
+  "fewshot_source": "scoring_fewshot.json",
+  "judge_dimensions": [
+    "logical_structure",
+    "temporal_operators",
+    "time_constraints",
+    "overall_meaning"
+  ],
+  "score_formula": "consistency_score = mean(4 dims, 0-100); S = 1 - consistency/100",
+  "skip_rule": "input parse_failed -> S=1.0, skip_reason=parse_failed, no API",
+  "decoding": {
+    "backtrans_temperature": "model default (unset)",
+    "judge_temperature_requested": "0.0",
+    "judge_temperature_effective": "0.0"
+  },
+  "smoke_sample_composition": "12 records = 9 control (test split, 3 is_correct==true per tier D2/D3/D4) + 3 errors (errors_D2.jsonl x2, errors_D4.jsonl x1), deduped by id",
+  "numeric_side_channel": "multiset of integers + infinite/infinity words compared between pred_stl and back_translation; prop_i placeholders are stripped (regex prop_\\d+ -> space) BEFORE extraction so proposition indices are not mistaken for time-interval numbers; recorded only, does not affect the score"
+}

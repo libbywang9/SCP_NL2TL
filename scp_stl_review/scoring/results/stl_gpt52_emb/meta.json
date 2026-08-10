@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-07-21T10:13:07Z",
+  "ablation": "embedding-similarity S_emb (local, no API)",
+  "emb_model": "sentence-transformers/all-mpnet-base-v2",
+  "sentence_transformers_version": "3.2.1",
+  "device": "cuda:0",
+  "input": "eval_nl vs back_translation (from stl_gpt52/backtrans_scored)",
+  "score_formula": "cos = cosine(emb(eval_nl), emb(back_translation)); S_emb = 1 - cos; consistency_score = cos",
+  "skip_rule": "back_translation None -> S_emb=1.0, cosine=None",
+  "label_note": "AUROC uses is_correct (same as the other STL channels)"
+}

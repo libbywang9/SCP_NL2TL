@@ -1,0 +1,20 @@
+{
+  "generated_utc": "2026-07-21T11:22:56Z",
+  "model": "gpt-5.2-2025-12-11",
+  "prompt_version": "stl_nl2stl_fewshot_v2",
+  "ablation": "self-consistency confidence S_sc",
+  "k": 5,
+  "sc_temperature_requested": "1.0",
+  "sc_temperature_effective": "1.0",
+  "score_formula": "S_sc = 1 - (mode canonical count / k); parse failures (None) form their own bucket",
+  "label_note": "AUROC uses the temperature=0 is_correct label (from scored_input_gpt52); S_sc is an alt confidence signal for that same deterministic prediction",
+  "output_counts": {
+    "test_D2": 150,
+    "test_D3": 150,
+    "test_D4": 150,
+    "reserve_D2": 50,
+    "reserve_D3": 50,
+    "reserve_D4": 50,
+    "total": 600
+  }
+}

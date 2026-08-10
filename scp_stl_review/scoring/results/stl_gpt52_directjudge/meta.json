@@ -1,0 +1,20 @@
+{
+  "generated_utc": "2026-07-21T08:19:16Z",
+  "ablation": "direct judge (NL vs STL formula) - no back-translation",
+  "judge_model": "gpt-5.4-2026-03-05",
+  "prompt_version": "stl_direct_judge_v1",
+  "fewshot": "none (zero-shot judge, mirroring the back-translation channel's zero-shot judge; scoring_fewshot.json feeds only the back-translation model, never the judge)",
+  "judge_dimensions": [
+    "logical_structure",
+    "temporal_operators",
+    "time_constraints",
+    "overall_meaning"
+  ],
+  "judge_input": "A=eval_nl, B=pred_stl (stored canonical prediction, the same formula the back-translation pipeline consumed)",
+  "score_formula": "consistency_score = mean(4 dims, 0-100); S = 1 - consistency/100",
+  "skip_rule": "input parse_failed -> S=1.0, skip_reason=parse_failed, no API",
+  "decoding": {
+    "judge_temperature_requested": "0.0",
+    "judge_temperature_effective": "0.0"
+  }
+}

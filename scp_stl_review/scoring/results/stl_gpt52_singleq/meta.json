@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-07-21T08:17:13Z",
+  "ablation": "single-question consistency (re-judge only; reuses persisted back_translation text, no re-translation)",
+  "judge_model": "gpt-5.4-2026-03-05",
+  "prompt_version": "stl_backtrans_singleq_v1",
+  "fewshot": "none (zero-shot; mirrors the mean4 back-translation judge so the only variable vs mean4 is 1-question vs 4-dim rubric)",
+  "judge_input": "Sentence 1 = eval_nl, Sentence 2 = back_translation (both from backtrans_scored/{split}_{tier}.jsonl)",
+  "score_formula": "S = 1 - consistency_score/100",
+  "skip_rule": "source back_translation is None -> copy source S/skip_reason, no API",
+  "decoding": {
+    "judge_temperature_requested": "0.0",
+    "judge_temperature_effective": "0.0"
+  }
+}

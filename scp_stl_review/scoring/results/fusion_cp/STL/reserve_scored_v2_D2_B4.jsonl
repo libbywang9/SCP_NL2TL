@@ -1,0 +1,200 @@
+{"id": "D2_STL_00000", "is_correct": true, "formula": "( ( globally [0,5] prop_1 ) and ( globally [3,4] negation prop_2 ) )", "consistency_score": 0.84375, "g_bt": 0.6875, "g_sc": 1.0}
+{"id": "D2_STL_00002", "is_correct": true, "formula": "( ( globally [251,6241] prop_2 ) and ( globally [4445,8883] negation prop_1 ) )", "consistency_score": 0.925, "g_bt": 0.85, "g_sc": 1.0}
+{"id": "D2_STL_00011", "is_correct": false, "formula": "( finally [0,500] prop_2 imply globally [0,999] prop_1 )", "consistency_score": 0.8875, "g_bt": 0.975, "g_sc": 0.8}
+{"id": "D2_STL_00019", "is_correct": true, "formula": "( finally prop_1 imply finally prop_2 )", "consistency_score": 0.89, "g_bt": 0.98, "g_sc": 0.8}
+{"id": "D2_STL_00023", "is_correct": false, "formula": "( finally prop_1 imply negation ( finally prop_2 ) )", "consistency_score": 0.91625, "g_bt": 0.8325, "g_sc": 1.0}
+{"id": "D2_STL_00043", "is_correct": false, "formula": "( globally [153,559] ( negation prop_1 ) and prop_2 )", "consistency_score": 0.7875, "g_bt": 0.575, "g_sc": 1.0}
+{"id": "D2_STL_00045", "is_correct": true, "formula": "( globally [440,773] prop_1 equal prop_2 )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00048", "is_correct": true, "formula": "( globally [60,250] prop_1 imply prop_2 )", "consistency_score": 0.8712500000000001, "g_bt": 0.9425, "g_sc": 0.8}
+{"id": "D2_STL_00052", "is_correct": true, "formula": "( globally [7254,12260] prop_2 and prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00058", "is_correct": false, "formula": "( globally prop_1 imply globally prop_2 )", "consistency_score": 0.78375, "g_bt": 0.9675, "g_sc": 0.6}
+{"id": "D2_STL_00066", "is_correct": false, "formula": "( negation ( finally prop_1 ) and prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00095", "is_correct": true, "formula": "( prop_1 or negation prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00105", "is_correct": true, "formula": "( prop_1 until negation prop_2 )", "consistency_score": 0.98125, "g_bt": 0.9625, "g_sc": 1.0}
+{"id": "D2_STL_00112", "is_correct": false, "formula": "( prop_2 imply finally [385,infinite] prop_1 )", "consistency_score": 0.97375, "g_bt": 0.9475, "g_sc": 1.0}
+{"id": "D2_STL_00113", "is_correct": false, "formula": "( prop_2 imply finally [61,infinite] prop_1 )", "consistency_score": 0.9175, "g_bt": 0.835, "g_sc": 1.0}
+{"id": "D2_STL_00127", "is_correct": false, "formula": "( prop_2 until prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00129", "is_correct": false, "formula": "finally ( prop_1 and globally ( finally prop_2 ) )", "consistency_score": 0.83125, "g_bt": 0.6625, "g_sc": 1.0}
+{"id": "D2_STL_00135", "is_correct": false, "formula": "finally ( prop_1 or finally prop_2 )", "consistency_score": 0.48124999999999996, "g_bt": 0.3625, "g_sc": 0.6}
+{"id": "D2_STL_00140", "is_correct": false, "formula": "finally ( prop_1 or prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00159", "is_correct": false, "formula": "globally ( finally prop_1 and prop_2 )", "consistency_score": 0.7, "g_bt": 0.4, "g_sc": 1.0}
+{"id": "D2_STL_00160", "is_correct": false, "formula": "globally ( finally prop_1 imply prop_2 )", "consistency_score": 0.97125, "g_bt": 0.9425, "g_sc": 1.0}
+{"id": "D2_STL_00164", "is_correct": false, "formula": "globally ( finally prop_1 or globally prop_2 )", "consistency_score": 0.9337500000000001, "g_bt": 0.8675, "g_sc": 1.0}
+{"id": "D2_STL_00166", "is_correct": false, "formula": "globally ( finally prop_1 or prop_2 )", "consistency_score": 0.8, "g_bt": 0.6, "g_sc": 1.0}
+{"id": "D2_STL_00174", "is_correct": false, "formula": "globally ( negation prop_1 and globally ( negation prop_2 ) )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00183", "is_correct": false, "formula": "globally ( negation prop_1 or prop_2 )", "consistency_score": 0.83125, "g_bt": 0.8625, "g_sc": 0.8}
+{"id": "D2_STL_00189", "is_correct": false, "formula": "globally ( prop_1 and finally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00190", "is_correct": false, "formula": "globally ( prop_1 and globally ( finally prop_2 ) )", "consistency_score": 0.8125, "g_bt": 0.625, "g_sc": 1.0}
+{"id": "D2_STL_00193", "is_correct": false, "formula": "globally ( prop_1 and negation ( finally prop_2 ) )", "consistency_score": 0.92875, "g_bt": 0.8575, "g_sc": 1.0}
+{"id": "D2_STL_00200", "is_correct": true, "formula": "globally ( prop_1 imply finally [12,60] prop_2 )", "consistency_score": 0.79, "g_bt": 0.98, "g_sc": 0.6}
+{"id": "D2_STL_00204", "is_correct": true, "formula": "globally ( prop_1 imply finally [15,41] ( globally [15,15] prop_2 ) )", "consistency_score": 0.9612499999999999, "g_bt": 0.9225, "g_sc": 1.0}
+{"id": "D2_STL_00219", "is_correct": false, "formula": "globally ( prop_1 imply finally [3,13] ( globally prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00223", "is_correct": false, "formula": "globally ( prop_1 imply finally [33,87] ( globally prop_2 ) )", "consistency_score": 0.7462500000000001, "g_bt": 0.6925, "g_sc": 0.8}
+{"id": "D2_STL_00237", "is_correct": true, "formula": "globally ( prop_1 imply finally [5,7] prop_2 )", "consistency_score": 0.96875, "g_bt": 0.9375, "g_sc": 1.0}
+{"id": "D2_STL_00255", "is_correct": true, "formula": "globally ( prop_1 imply finally [79,94] ( globally [1,90] prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00267", "is_correct": true, "formula": "globally ( prop_1 imply finally prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00269", "is_correct": false, "formula": "globally ( prop_1 imply globally [0,0] ( finally [0,0] prop_2 ) )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00273", "is_correct": true, "formula": "globally ( prop_1 imply globally [0,27] ( finally [0,1] prop_2 ) )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00278", "is_correct": true, "formula": "globally ( prop_1 imply globally [1082,6291] ( finally [4916,14339] prop_2 ) )", "consistency_score": 0.9975, "g_bt": 0.995, "g_sc": 1.0}
+{"id": "D2_STL_00295", "is_correct": true, "formula": "globally ( prop_1 imply globally [20,44] prop_2 )", "consistency_score": 0.96625, "g_bt": 0.9325, "g_sc": 1.0}
+{"id": "D2_STL_00297", "is_correct": true, "formula": "globally ( prop_1 imply globally [23,23] ( finally [30,87] prop_2 ) )", "consistency_score": 0.90625, "g_bt": 0.8125, "g_sc": 1.0}
+{"id": "D2_STL_00302", "is_correct": true, "formula": "globally ( prop_1 imply globally [25,92] ( finally [9,49] prop_2 ) )", "consistency_score": 0.9625, "g_bt": 0.925, "g_sc": 1.0}
+{"id": "D2_STL_00306", "is_correct": true, "formula": "globally ( prop_1 imply globally [2618,7147] ( finally [1073,6903] prop_2 ) )", "consistency_score": 0.9450000000000001, "g_bt": 0.89, "g_sc": 1.0}
+{"id": "D2_STL_00310", "is_correct": true, "formula": "globally ( prop_1 imply globally [29,87] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00317", "is_correct": true, "formula": "globally ( prop_1 imply globally [33,70] prop_2 )", "consistency_score": 0.89, "g_bt": 0.98, "g_sc": 0.8}
+{"id": "D2_STL_00319", "is_correct": true, "formula": "globally ( prop_1 imply globally [3373,9535] ( finally prop_2 ) )", "consistency_score": 0.9025000000000001, "g_bt": 0.805, "g_sc": 1.0}
+{"id": "D2_STL_00332", "is_correct": true, "formula": "globally ( prop_1 imply globally [4,90] ( finally [10,45] prop_2 ) )", "consistency_score": 0.9625, "g_bt": 0.925, "g_sc": 1.0}
+{"id": "D2_STL_00334", "is_correct": true, "formula": "globally ( prop_1 imply globally [4496,13940] ( finally [9522,10683] prop_2 ) )", "consistency_score": 0.9425, "g_bt": 0.885, "g_sc": 1.0}
+{"id": "D2_STL_00339", "is_correct": true, "formula": "globally ( prop_1 imply globally [5386,11835] ( finally [8441,17021] prop_2 ) )", "consistency_score": 0.98875, "g_bt": 0.9775, "g_sc": 1.0}
+{"id": "D2_STL_00341", "is_correct": true, "formula": "globally ( prop_1 imply globally [54,89] ( finally [0,1] prop_2 ) )", "consistency_score": 0.9924999999999999, "g_bt": 0.985, "g_sc": 1.0}
+{"id": "D2_STL_00372", "is_correct": false, "formula": "globally ( prop_1 imply globally [9167,15380] prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00005", "is_correct": true, "formula": "( ( globally [7199,14350] prop_1 ) and ( globally [8,6580] negation prop_2 ) )", "consistency_score": 0.88375, "g_bt": 0.7675, "g_sc": 1.0}
+{"id": "D2_STL_00006", "is_correct": true, "formula": "( ( globally [8239,10250] prop_2 ) and ( globally [3686,5689] negation prop_1 ) )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00010", "is_correct": false, "formula": "( finally [0,500] prop_1 imply globally [0,999] prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00013", "is_correct": false, "formula": "( finally [0,7627] prop_1 imply globally [0,5442] prop_2 )", "consistency_score": 0.8912500000000001, "g_bt": 0.9825, "g_sc": 0.8}
+{"id": "D2_STL_00015", "is_correct": true, "formula": "( finally [18,257] prop_1 until prop_2 )", "consistency_score": 0.8574999999999999, "g_bt": 0.715, "g_sc": 1.0}
+{"id": "D2_STL_00016", "is_correct": true, "formula": "( finally [2761,3950] prop_1 until prop_2 )", "consistency_score": 0.925, "g_bt": 0.85, "g_sc": 1.0}
+{"id": "D2_STL_00020", "is_correct": false, "formula": "( finally prop_1 imply globally ( finally prop_2 ) )", "consistency_score": 0.9724999999999999, "g_bt": 0.945, "g_sc": 1.0}
+{"id": "D2_STL_00021", "is_correct": true, "formula": "( finally prop_1 imply globally ( negation prop_2 ) )", "consistency_score": 0.81875, "g_bt": 0.6375, "g_sc": 1.0}
+{"id": "D2_STL_00024", "is_correct": false, "formula": "( finally prop_1 imply negation prop_2 )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00028", "is_correct": false, "formula": "( globally ( finally prop_1 ) imply globally ( negation prop_2 ) )", "consistency_score": 0.7537499999999999, "g_bt": 0.9075, "g_sc": 0.6}
+{"id": "D2_STL_00033", "is_correct": true, "formula": "( globally ( negation prop_1 ) imply globally ( negation prop_2 ) )", "consistency_score": 0.8625, "g_bt": 0.925, "g_sc": 0.8}
+{"id": "D2_STL_00036", "is_correct": true, "formula": "( globally [0,10] prop_1 and finally [0,10] prop_2 )", "consistency_score": 0.975, "g_bt": 0.95, "g_sc": 1.0}
+{"id": "D2_STL_00037", "is_correct": true, "formula": "( globally [0,10] prop_2 and finally [0,10] prop_1 )", "consistency_score": 0.975, "g_bt": 0.95, "g_sc": 1.0}
+{"id": "D2_STL_00040", "is_correct": true, "formula": "( globally [0,7993] prop_1 and finally [0,7993] prop_2 )", "consistency_score": 0.9650000000000001, "g_bt": 0.93, "g_sc": 1.0}
+{"id": "D2_STL_00042", "is_correct": true, "formula": "( globally [138,343] prop_2 and prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00047", "is_correct": false, "formula": "( globally [454,884] prop_2 or prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00050", "is_correct": false, "formula": "( globally [6169,15995] ( negation prop_1 ) until [1573,2379] prop_2 )", "consistency_score": 0.8775, "g_bt": 0.955, "g_sc": 0.8}
+{"id": "D2_STL_00054", "is_correct": false, "formula": "( globally [9533,9782] ( negation prop_1 ) and prop_2 )", "consistency_score": 0.80625, "g_bt": 0.6125, "g_sc": 1.0}
+{"id": "D2_STL_00055", "is_correct": true, "formula": "( globally [96,129] ( negation prop_1 ) until [480,686] prop_2 )", "consistency_score": 0.915, "g_bt": 0.83, "g_sc": 1.0}
+{"id": "D2_STL_00056", "is_correct": false, "formula": "( globally prop_1 imply finally prop_2 )", "consistency_score": 0.51625, "g_bt": 0.4325, "g_sc": 0.6}
+{"id": "D2_STL_00059", "is_correct": true, "formula": "( globally prop_1 imply prop_2 )", "consistency_score": 0.76, "g_bt": 0.92, "g_sc": 0.6}
+{"id": "D2_STL_00061", "is_correct": false, "formula": "( globally prop_2 until finally prop_1 )", "consistency_score": 0.725, "g_bt": 0.45, "g_sc": 1.0}
+{"id": "D2_STL_00064", "is_correct": false, "formula": "( negation ( finally [2315,11253] prop_2 ) or prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00069", "is_correct": true, "formula": "( negation prop_1 ) until prop_2", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00070", "is_correct": false, "formula": "( negation prop_1 and prop_2 )", "consistency_score": 0.8225, "g_bt": 0.845, "g_sc": 0.8}
+{"id": "D2_STL_00071", "is_correct": true, "formula": "( negation prop_1 equal prop_2 )", "consistency_score": 0.85625, "g_bt": 0.7125, "g_sc": 1.0}
+{"id": "D2_STL_00074", "is_correct": true, "formula": "( negation prop_2 imply prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00076", "is_correct": true, "formula": "( prop_1 and finally prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00078", "is_correct": true, "formula": "( prop_1 and globally ( negation prop_2 ) )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00079", "is_correct": true, "formula": "( prop_1 and globally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00080", "is_correct": true, "formula": "( prop_1 and negation prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00084", "is_correct": false, "formula": "( prop_1 imply finally [9750,infinite] prop_2 )", "consistency_score": 0.9875, "g_bt": 0.975, "g_sc": 1.0}
+{"id": "D2_STL_00085", "is_correct": true, "formula": "( prop_1 imply finally prop_2 )", "consistency_score": 0.98375, "g_bt": 0.9675, "g_sc": 1.0}
+{"id": "D2_STL_00086", "is_correct": false, "formula": "( prop_1 imply globally ( finally prop_2 ) )", "consistency_score": 0.725, "g_bt": 0.45, "g_sc": 1.0}
+{"id": "D2_STL_00089", "is_correct": true, "formula": "( prop_1 imply negation prop_2 )", "consistency_score": 0.7887500000000001, "g_bt": 0.9775, "g_sc": 0.6}
+{"id": "D2_STL_00094", "is_correct": true, "formula": "( prop_1 or globally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00097", "is_correct": true, "formula": "( prop_1 until [107,189] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00102", "is_correct": false, "formula": "( prop_1 until globally ( finally prop_2 ) )", "consistency_score": 0.98875, "g_bt": 0.9775, "g_sc": 1.0}
+{"id": "D2_STL_00104", "is_correct": true, "formula": "( prop_1 until globally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00107", "is_correct": true, "formula": "( prop_2 and negation prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00108", "is_correct": true, "formula": "( prop_2 and prop_1 )", "consistency_score": 0.98875, "g_bt": 0.9775, "g_sc": 1.0}
+{"id": "D2_STL_00109", "is_correct": true, "formula": "( prop_2 equal prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00110", "is_correct": false, "formula": "( prop_2 imply finally [2739,infinite] prop_1 )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00116", "is_correct": false, "formula": "( prop_2 imply globally prop_1 )", "consistency_score": 0.905, "g_bt": 0.81, "g_sc": 1.0}
+{"id": "D2_STL_00117", "is_correct": false, "formula": "( prop_2 imply prop_1 )", "consistency_score": 0.85625, "g_bt": 0.7125, "g_sc": 1.0}
+{"id": "D2_STL_00118", "is_correct": true, "formula": "( prop_2 or prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00119", "is_correct": false, "formula": "( prop_2 until [2074,5703] prop_1 )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00120", "is_correct": false, "formula": "( prop_2 until [293,587] prop_1 )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00121", "is_correct": false, "formula": "( prop_2 until [322,728] prop_1 )", "consistency_score": 0.73875, "g_bt": 0.8775, "g_sc": 0.6}
+{"id": "D2_STL_00128", "is_correct": false, "formula": "finally ( prop_1 and finally prop_2 )", "consistency_score": 0.8, "g_bt": 1.0, "g_sc": 0.6}
+{"id": "D2_STL_00131", "is_correct": false, "formula": "finally ( prop_1 and globally prop_2 )", "consistency_score": 0.6125, "g_bt": 0.425, "g_sc": 0.8}
+{"id": "D2_STL_00132", "is_correct": false, "formula": "finally ( prop_1 and negation prop_2 )", "consistency_score": 0.6312500000000001, "g_bt": 0.4625, "g_sc": 0.8}
+{"id": "D2_STL_00143", "is_correct": false, "formula": "finally ( prop_1 until globally ( negation prop_2 ) )", "consistency_score": 0.625, "g_bt": 0.45, "g_sc": 0.8}
+{"id": "D2_STL_00147", "is_correct": false, "formula": "finally ( prop_1 until prop_2 )", "consistency_score": 0.85625, "g_bt": 0.7125, "g_sc": 1.0}
+{"id": "D2_STL_00148", "is_correct": true, "formula": "finally ( prop_2 and prop_1 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00149", "is_correct": false, "formula": "finally ( prop_2 imply ( globally prop_1 ) )", "consistency_score": 0.8712500000000001, "g_bt": 0.9425, "g_sc": 0.8}
+{"id": "D2_STL_00150", "is_correct": false, "formula": "finally ( prop_2 or prop_1 )", "consistency_score": 0.625, "g_bt": 0.65, "g_sc": 0.6}
+{"id": "D2_STL_00152", "is_correct": true, "formula": "finally prop_1 and globally ( negation prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00155", "is_correct": false, "formula": "globally ( finally prop_1 and globally ( finally prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00158", "is_correct": false, "formula": "globally ( finally prop_1 and negation prop_2 )", "consistency_score": 0.9724999999999999, "g_bt": 0.945, "g_sc": 1.0}
+{"id": "D2_STL_00161", "is_correct": false, "formula": "globally ( finally prop_1 or finally prop_2 )", "consistency_score": 0.8912500000000001, "g_bt": 0.9825, "g_sc": 0.8}
+{"id": "D2_STL_00162", "is_correct": false, "formula": "globally ( finally prop_1 or globally ( finally prop_2 ) )", "consistency_score": 0.8125, "g_bt": 0.625, "g_sc": 1.0}
+{"id": "D2_STL_00167", "is_correct": false, "formula": "globally ( finally prop_1 until finally prop_2 )", "consistency_score": 0.8625, "g_bt": 0.925, "g_sc": 0.8}
+{"id": "D2_STL_00168", "is_correct": false, "formula": "globally ( finally prop_1 until globally ( negation prop_2 ) )", "consistency_score": 0.7887500000000001, "g_bt": 0.9775, "g_sc": 0.6}
+{"id": "D2_STL_00172", "is_correct": false, "formula": "globally ( negation prop_1 and finally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00175", "is_correct": false, "formula": "globally ( negation prop_1 and globally prop_2 )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00176", "is_correct": false, "formula": "globally ( negation prop_1 and negation prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00178", "is_correct": false, "formula": "globally ( negation prop_1 or finally prop_2 )", "consistency_score": 0.99875, "g_bt": 0.9975, "g_sc": 1.0}
+{"id": "D2_STL_00179", "is_correct": false, "formula": "globally ( negation prop_1 or globally ( finally prop_2 ) )", "consistency_score": 0.6, "g_bt": 0.6, "g_sc": 0.6}
+{"id": "D2_STL_00187", "is_correct": false, "formula": "globally ( negation prop_1 until negation prop_2 )", "consistency_score": 0.95375, "g_bt": 0.9075, "g_sc": 1.0}
+{"id": "D2_STL_00188", "is_correct": false, "formula": "globally ( negation prop_1 until prop_2 )", "consistency_score": 0.9875, "g_bt": 0.975, "g_sc": 1.0}
+{"id": "D2_STL_00192", "is_correct": false, "formula": "globally ( prop_1 and globally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00195", "is_correct": false, "formula": "globally ( prop_1 and prop_2 )", "consistency_score": 0.97125, "g_bt": 0.9425, "g_sc": 1.0}
+{"id": "D2_STL_00198", "is_correct": true, "formula": "globally ( prop_1 imply finally [0,13] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00201", "is_correct": true, "formula": "globally ( prop_1 imply finally [13,18] ( globally [4,65] prop_2 ) )", "consistency_score": 0.9824999999999999, "g_bt": 0.965, "g_sc": 1.0}
+{"id": "D2_STL_00208", "is_correct": true, "formula": "globally ( prop_1 imply finally [19,62] ( globally prop_2 ) )", "consistency_score": 0.9962500000000001, "g_bt": 0.9925, "g_sc": 1.0}
+{"id": "D2_STL_00209", "is_correct": true, "formula": "globally ( prop_1 imply finally [1990,6790] prop_2 )", "consistency_score": 0.98125, "g_bt": 0.9625, "g_sc": 1.0}
+{"id": "D2_STL_00214", "is_correct": true, "formula": "globally ( prop_1 imply finally [27,49] ( globally [25,49] prop_2 ) )", "consistency_score": 0.9962500000000001, "g_bt": 0.9925, "g_sc": 1.0}
+{"id": "D2_STL_00217", "is_correct": false, "formula": "globally ( prop_1 imply finally [2911,4510] prop_2 )", "consistency_score": 0.9625, "g_bt": 0.925, "g_sc": 1.0}
+{"id": "D2_STL_00220", "is_correct": true, "formula": "globally ( prop_1 imply finally [3,45] prop_2 )", "consistency_score": 0.79, "g_bt": 0.98, "g_sc": 0.6}
+{"id": "D2_STL_00221", "is_correct": true, "formula": "globally ( prop_1 imply finally [30,43] ( globally prop_2 ) )", "consistency_score": 0.64375, "g_bt": 0.6875, "g_sc": 0.6}
+{"id": "D2_STL_00227", "is_correct": true, "formula": "globally ( prop_1 imply finally [3522,12532] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00228", "is_correct": true, "formula": "globally ( prop_1 imply finally [37,99] ( globally [12,14] prop_2 ) )", "consistency_score": 0.9575, "g_bt": 0.915, "g_sc": 1.0}
+{"id": "D2_STL_00230", "is_correct": true, "formula": "globally ( prop_1 imply finally [3838,5659] prop_2 )", "consistency_score": 0.9962500000000001, "g_bt": 0.9925, "g_sc": 1.0}
+{"id": "D2_STL_00232", "is_correct": true, "formula": "globally ( prop_1 imply finally [46,53] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00233", "is_correct": true, "formula": "globally ( prop_1 imply finally [46,73] prop_2 )", "consistency_score": 0.9862500000000001, "g_bt": 0.9725, "g_sc": 1.0}
+{"id": "D2_STL_00236", "is_correct": true, "formula": "globally ( prop_1 imply finally [4868,8815] prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00240", "is_correct": false, "formula": "globally ( prop_1 imply finally [54,66] ( globally prop_2 ) )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00242", "is_correct": true, "formula": "globally ( prop_1 imply finally [580,3452] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00245", "is_correct": true, "formula": "globally ( prop_1 imply finally [6225,8619] ( globally [2268,8226] prop_2 ) )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00248", "is_correct": true, "formula": "globally ( prop_1 imply finally [679,1619] prop_2 )", "consistency_score": 0.99125, "g_bt": 0.9825, "g_sc": 1.0}
+{"id": "D2_STL_00252", "is_correct": true, "formula": "globally ( prop_1 imply finally [7,17] prop_2 )", "consistency_score": 0.9962500000000001, "g_bt": 0.9925, "g_sc": 1.0}
+{"id": "D2_STL_00256", "is_correct": true, "formula": "globally ( prop_1 imply finally [8,10] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00258", "is_correct": true, "formula": "globally ( prop_1 imply finally [8453,13906] prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00259", "is_correct": false, "formula": "globally ( prop_1 imply finally [86,97] ( globally prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00260", "is_correct": true, "formula": "globally ( prop_1 imply finally [9,13] ( globally prop_2 ) )", "consistency_score": 0.9450000000000001, "g_bt": 0.89, "g_sc": 1.0}
+{"id": "D2_STL_00263", "is_correct": true, "formula": "globally ( prop_1 imply finally [933,4662] ( globally prop_2 ) )", "consistency_score": 0.9824999999999999, "g_bt": 0.965, "g_sc": 1.0}
+{"id": "D2_STL_00265", "is_correct": true, "formula": "globally ( prop_1 imply finally [977,6129] ( globally prop_2 ) )", "consistency_score": 0.8225, "g_bt": 0.845, "g_sc": 0.8}
+{"id": "D2_STL_00270", "is_correct": true, "formula": "globally ( prop_1 imply globally [0,0] ( finally [0,17] prop_2 ) )", "consistency_score": 0.79, "g_bt": 0.98, "g_sc": 0.6}
+{"id": "D2_STL_00277", "is_correct": false, "formula": "globally ( prop_1 imply globally [1040,5590] ( finally prop_2 ) )", "consistency_score": 0.87625, "g_bt": 0.9525, "g_sc": 0.8}
+{"id": "D2_STL_00279", "is_correct": true, "formula": "globally ( prop_1 imply globally [1247,6847] ( finally prop_2 ) )", "consistency_score": 0.8574999999999999, "g_bt": 0.715, "g_sc": 1.0}
+{"id": "D2_STL_00280", "is_correct": true, "formula": "globally ( prop_1 imply globally [13,31] prop_2 )", "consistency_score": 0.9625, "g_bt": 0.925, "g_sc": 1.0}
+{"id": "D2_STL_00281", "is_correct": true, "formula": "globally ( prop_1 imply globally [13,77] ( finally [65,95] prop_2 ) )", "consistency_score": 0.99875, "g_bt": 0.9975, "g_sc": 1.0}
+{"id": "D2_STL_00284", "is_correct": true, "formula": "globally ( prop_1 imply globally [15,48] ( finally prop_2 ) )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00288", "is_correct": true, "formula": "globally ( prop_1 imply globally [17,36] ( finally [24,25] prop_2 ) )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00289", "is_correct": true, "formula": "globally ( prop_1 imply globally [17,36] prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00290", "is_correct": true, "formula": "globally ( prop_1 imply globally [1755,11098] ( finally prop_2 ) )", "consistency_score": 0.95625, "g_bt": 0.9125, "g_sc": 1.0}
+{"id": "D2_STL_00291", "is_correct": true, "formula": "globally ( prop_1 imply globally [1791,2046] ( finally prop_2 ) )", "consistency_score": 0.87, "g_bt": 0.74, "g_sc": 1.0}
+{"id": "D2_STL_00292", "is_correct": true, "formula": "globally ( prop_1 imply globally [18,63] ( finally prop_2 ) )", "consistency_score": 0.87, "g_bt": 0.74, "g_sc": 1.0}
+{"id": "D2_STL_00305", "is_correct": true, "formula": "globally ( prop_1 imply globally [26,44] ( finally prop_2 ) )", "consistency_score": 0.9425, "g_bt": 0.885, "g_sc": 1.0}
+{"id": "D2_STL_00308", "is_correct": true, "formula": "globally ( prop_1 imply globally [28,37] ( finally [12,20] prop_2 ) )", "consistency_score": 0.995, "g_bt": 0.99, "g_sc": 1.0}
+{"id": "D2_STL_00309", "is_correct": true, "formula": "globally ( prop_1 imply globally [28,48] ( finally [12,79] prop_2 ) )", "consistency_score": 0.98875, "g_bt": 0.9775, "g_sc": 1.0}
+{"id": "D2_STL_00313", "is_correct": true, "formula": "globally ( prop_1 imply globally [3,22] ( finally prop_2 ) )", "consistency_score": 0.8574999999999999, "g_bt": 0.715, "g_sc": 1.0}
+{"id": "D2_STL_00314", "is_correct": true, "formula": "globally ( prop_1 imply globally [30,32] ( finally [73,81] prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00315", "is_correct": false, "formula": "globally ( prop_1 imply globally [3219,10230] prop_2 )", "consistency_score": 0.9625, "g_bt": 0.925, "g_sc": 1.0}
+{"id": "D2_STL_00326", "is_correct": false, "formula": "globally ( prop_1 imply globally [3678,9691] ( finally [3678,9691] prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00328", "is_correct": true, "formula": "globally ( prop_1 imply globally [4,33] ( finally [4,78] prop_2 ) )", "consistency_score": 0.98125, "g_bt": 0.9625, "g_sc": 1.0}
+{"id": "D2_STL_00329", "is_correct": true, "formula": "globally ( prop_1 imply globally [4,4] prop_2 )", "consistency_score": 0.80625, "g_bt": 0.6125, "g_sc": 1.0}
+{"id": "D2_STL_00331", "is_correct": true, "formula": "globally ( prop_1 imply globally [4,74] ( finally prop_2 ) )", "consistency_score": 0.885, "g_bt": 0.77, "g_sc": 1.0}
+{"id": "D2_STL_00333", "is_correct": true, "formula": "globally ( prop_1 imply globally [414,4041] ( finally [1923,5600] prop_2 ) )", "consistency_score": 0.975, "g_bt": 0.95, "g_sc": 1.0}
+{"id": "D2_STL_00338", "is_correct": true, "formula": "globally ( prop_1 imply globally [5376,11531] prop_2 )", "consistency_score": 0.9962500000000001, "g_bt": 0.9925, "g_sc": 1.0}
+{"id": "D2_STL_00340", "is_correct": true, "formula": "globally ( prop_1 imply globally [54,71] ( finally [23,51] prop_2 ) )", "consistency_score": 0.99875, "g_bt": 0.9975, "g_sc": 1.0}
+{"id": "D2_STL_00344", "is_correct": true, "formula": "globally ( prop_1 imply globally [6,78] ( finally [36,46] prop_2 ) )", "consistency_score": 0.98125, "g_bt": 0.9625, "g_sc": 1.0}
+{"id": "D2_STL_00346", "is_correct": true, "formula": "globally ( prop_1 imply globally [611,2082] ( finally prop_2 ) )", "consistency_score": 0.65875, "g_bt": 0.5175, "g_sc": 0.8}
+{"id": "D2_STL_00349", "is_correct": true, "formula": "globally ( prop_1 imply globally [6678,10081] ( finally [5091,7878] prop_2 ) )", "consistency_score": 0.9425, "g_bt": 0.885, "g_sc": 1.0}
+{"id": "D2_STL_00350", "is_correct": true, "formula": "globally ( prop_1 imply globally [6704,13887] ( finally [5402,11221] prop_2 ) )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00352", "is_correct": true, "formula": "globally ( prop_1 imply globally [6898,11508] ( finally prop_2 ) )", "consistency_score": 0.8674999999999999, "g_bt": 0.735, "g_sc": 1.0}
+{"id": "D2_STL_00358", "is_correct": true, "formula": "globally ( prop_1 imply globally [7721,16927] prop_2 )", "consistency_score": 0.9450000000000001, "g_bt": 0.89, "g_sc": 1.0}
+{"id": "D2_STL_00359", "is_correct": true, "formula": "globally ( prop_1 imply globally [7903,11530] ( finally [5304,10161] prop_2 ) )", "consistency_score": 0.9862500000000001, "g_bt": 0.9725, "g_sc": 1.0}
+{"id": "D2_STL_00361", "is_correct": true, "formula": "globally ( prop_1 imply globally [8,81] ( finally prop_2 ) )", "consistency_score": 0.82375, "g_bt": 0.6475, "g_sc": 1.0}
+{"id": "D2_STL_00362", "is_correct": true, "formula": "globally ( prop_1 imply globally [8137,14333] ( finally [7120,13064] prop_2 ) )", "consistency_score": 0.9762500000000001, "g_bt": 0.9525, "g_sc": 1.0}
+{"id": "D2_STL_00365", "is_correct": true, "formula": "globally ( prop_1 imply globally [8553,16646] ( finally [1508,6055] prop_2 ) )", "consistency_score": 0.87625, "g_bt": 0.9525, "g_sc": 0.8}
+{"id": "D2_STL_00366", "is_correct": false, "formula": "globally ( prop_1 imply globally [8842,11890] ( finally [8547,13437] prop_2 ) )", "consistency_score": 0.7987500000000001, "g_bt": 0.9975, "g_sc": 0.6}
+{"id": "D2_STL_00367", "is_correct": false, "formula": "globally ( prop_1 imply globally [8844,15238] ( finally prop_2 ) )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00370", "is_correct": true, "formula": "globally ( prop_1 imply globally [9,48] prop_2 )", "consistency_score": 0.865, "g_bt": 0.73, "g_sc": 1.0}
+{"id": "D2_STL_00371", "is_correct": true, "formula": "globally ( prop_1 imply globally [903,7650] ( finally prop_2 ) )", "consistency_score": 0.8674999999999999, "g_bt": 0.735, "g_sc": 1.0}
+{"id": "D2_STL_00373", "is_correct": true, "formula": "globally ( prop_1 imply globally [9204,15418] prop_2 )", "consistency_score": 0.97875, "g_bt": 0.9575, "g_sc": 1.0}
+{"id": "D2_STL_00375", "is_correct": true, "formula": "globally ( prop_1 imply globally [9398,17833] prop_2 )", "consistency_score": 0.9924999999999999, "g_bt": 0.985, "g_sc": 1.0}
+{"id": "D2_STL_00377", "is_correct": true, "formula": "globally ( prop_1 imply globally [961,4226] prop_2 )", "consistency_score": 0.99, "g_bt": 0.98, "g_sc": 1.0}
+{"id": "D2_STL_00380", "is_correct": true, "formula": "globally ( prop_1 imply globally prop_2 )", "consistency_score": 0.71625, "g_bt": 0.8325, "g_sc": 0.6}
+{"id": "D2_STL_00384", "is_correct": false, "formula": "globally ( prop_1 or globally ( negation prop_2 ) )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00386", "is_correct": false, "formula": "globally ( prop_1 or negation prop_2 )", "consistency_score": 0.98875, "g_bt": 0.9775, "g_sc": 1.0}
+{"id": "D2_STL_00395", "is_correct": false, "formula": "negation ( prop_1 and globally prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00397", "is_correct": true, "formula": "negation ( prop_1 and prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00400", "is_correct": false, "formula": "negation ( prop_1 or globally ( negation prop_2 ) )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00402", "is_correct": false, "formula": "negation ( prop_1 or negation prop_2 )", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00403", "is_correct": false, "formula": "negation ( prop_1 or prop_2 )", "consistency_score": 0.84375, "g_bt": 0.6875, "g_sc": 1.0}
+{"id": "D2_STL_00406", "is_correct": false, "formula": "negation ( prop_1 until prop_2 )", "consistency_score": 0.91625, "g_bt": 0.8325, "g_sc": 1.0}
+{"id": "D2_STL_00407", "is_correct": true, "formula": "prop_1", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}
+{"id": "D2_STL_00409", "is_correct": true, "formula": "prop_2 or prop_1", "consistency_score": 1.0, "g_bt": 1.0, "g_sc": 1.0}

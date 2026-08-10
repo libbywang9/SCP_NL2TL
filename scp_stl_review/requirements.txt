@@ -1,0 +1,7 @@
+# Core reproduction (run_stl_review.py: CP + tables) uses the Python standard
+# library only -- no third-party package required.
+# The included OOD gate (scoring/ood_gate.py) and scoring scripts additionally need:
+numpy==1.22.3
+torch==2.4.1
+sentence-transformers==3.2.1
+openai==2.2.0
